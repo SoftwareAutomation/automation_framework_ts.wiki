@@ -3,7 +3,7 @@
 ***
 
 ## getRequest
-/**
+```/**
  * Makes a GET request to the specified endpoint with optional payload and headers.
  * 
  * @param endpoint - The API endpoint to request.
@@ -16,6 +16,7 @@ export const getRequest = async (endpoint: endpoints | string, payload: string |
         : payload ? await request.get(endpoint)
             .send(payload) : await request.get(endpoint)
 }
+```
 
 Here's a breakdown of the documentation:
 
