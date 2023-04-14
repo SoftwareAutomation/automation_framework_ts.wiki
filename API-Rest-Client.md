@@ -30,44 +30,25 @@ This Makes a GET request to the specified endpoint with optional payload and hea
 
 ***
 
-Function Signature
-typescript
-Copy code
+## postRequest
+
+Example:
+```
+/**
+ * Sends a POST request to the specified endpoint with the given payload and headers (if provided).
+ *
+ * @param endpoint Specifies the endpoint to which the request should be sent.
+ * @param payload Specifies the data to be sent as the request payload. This can be a string or an object.
+ * @param headers Specifies any additional headers to be included in the request.
+ * @returns A Promise that resolves to a Response object representing the response from the server.
+ */
 export const postRequest = async (
   endpoint: endpoints,
   payload: string | object,
   headers?: object
-): Promise<Response> => { ... }
-Description
-This function sends a POST request to the specified endpoint with the given payload and headers (if provided).
-
-endpoint (required): Specifies the endpoint to which the request should be sent.
-payload (required): Specifies the data to be sent as the request payload. This can be a string or an object.
-headers (optional): Specifies any additional headers to be included in the request.
-Returns
-This function returns a Promise that resolves to a Response object representing the response from the server.
-
-Example Usage
-typescript
-Copy code
-import { postRequest } from './utils';
-
-const endpoint = '/api/create-user';
-const payload = {
-  name: 'John Doe',
-  email: 'johndoe@example.com',
-  password: 's3cret',
-};
-const headers = {
-  Authorization: 'Bearer xxxxxxxx',
-  'Content-Type': 'application/json',
-};
-
-try {
-  const response = await postRequest(endpoint, payload, headers);
-  console.log(response);
-} catch (error) {
-  console.error(error);
+): Promise<Response> => {
+  return headers ?  await request.post(endpoint).set(headers).send(payload) : await request.post(endpoint).send(payload)
 }
+```
 ***
 
