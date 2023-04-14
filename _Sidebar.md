@@ -1,4 +1,8 @@
 > [Home](https://github.com/SoftwareAutomation/automation_framework_ts/wiki)
 >> API
->> Utils
->>> Rest Client
+>>> Utils
+>>>> Rest Client
+>> Mobile
+>>> Utils
+>> Web
+>>> Utils
