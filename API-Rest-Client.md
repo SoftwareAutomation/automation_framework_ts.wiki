@@ -27,6 +27,7 @@ This Makes a GET request to the specified endpoint with optional payload and hea
 
 ***
 
+## postRequest
 ### `postRequest(endpoint: endpoints, payload: string | object, headers?: object): Promise<Response>`
 
 Sends a POST request to the specified endpoint with optional payload and headers.
@@ -44,8 +45,6 @@ A Promise that resolves with the `Response` object returned by the API.
 const response = await postRequest('/api/users', { name: 'John', age: 30 }, { Authorization: 'Bearer abc123' });
 console.log(response.status); // 201
 console.log(response.body); // { id: 123, name: 'John', age: 30 }
-typescript
-Copy code
 
 ***
 
