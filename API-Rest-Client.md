@@ -33,7 +33,7 @@ This Makes a GET request to the specified endpoint with optional payload and hea
 ## postRequest
 
 Example:
-```
+``` typescript
 /**
  * Sends a POST request to the specified endpoint with the given payload and headers (if provided).
  *
