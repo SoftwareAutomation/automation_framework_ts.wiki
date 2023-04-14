@@ -1,5 +1,5 @@
 > [Home](https://github.com/SoftwareAutomation/automation_framework_ts/wiki)
->> API
+>> [API](https://github.com/SoftwareAutomation/automation_framework_ts/wiki/API)
 >>> Utils
 >>>> Rest Client
 >> Mobile
