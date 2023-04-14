@@ -10,6 +10,9 @@
 
 >> [Mobile](https://github.com/SoftwareAutomation/automation_framework_ts/wiki/Mobile)
 >>> Utils
+
+***
+
 >> Web
 >>> Utils
 ***
