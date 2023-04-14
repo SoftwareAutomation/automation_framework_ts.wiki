@@ -1,4 +1,4 @@
-> [https://github.com/SoftwareAutomation/automation_framework_ts/wiki](Home)
+> [Home](https://github.com/SoftwareAutomation/automation_framework_ts/wiki)
 >> API
 >>> Utils
 >>>> Rest Client
