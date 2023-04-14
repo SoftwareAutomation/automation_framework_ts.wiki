@@ -30,24 +30,44 @@ This Makes a GET request to the specified endpoint with optional payload and hea
 
 ***
 
-## postRequest
-### `postRequest(endpoint: endpoints, payload: string | object, headers?: object): Promise<Response>`
+Function Signature
+typescript
+Copy code
+export const postRequest = async (
+  endpoint: endpoints,
+  payload: string | object,
+  headers?: object
+): Promise<Response> => { ... }
+Description
+This function sends a POST request to the specified endpoint with the given payload and headers (if provided).
 
-Sends a POST request to the specified endpoint with optional payload and headers.
+endpoint (required): Specifies the endpoint to which the request should be sent.
+payload (required): Specifies the data to be sent as the request payload. This can be a string or an object.
+headers (optional): Specifies any additional headers to be included in the request.
+Returns
+This function returns a Promise that resolves to a Response object representing the response from the server.
 
-#### Parameters
-- `endpoint` (type: `endpoints`): The API endpoint to send the POST request to.
-- `payload` (type: `string | object`, optional): Optional data to include in the request body.
-- `headers` (type: `object`, optional): Optional HTTP headers to send with the request.
+Example Usage
+typescript
+Copy code
+import { postRequest } from './utils';
 
-#### Return value
-A Promise that resolves with the `Response` object returned by the API.
+const endpoint = '/api/create-user';
+const payload = {
+  name: 'John Doe',
+  email: 'johndoe@example.com',
+  password: 's3cret',
+};
+const headers = {
+  Authorization: 'Bearer xxxxxxxx',
+  'Content-Type': 'application/json',
+};
 
-#### Example usage
-```typescript
-const response = await postRequest('/api/users', { name: 'John', age: 30 }, { Authorization: 'Bearer abc123' });
-console.log(response.status); // 201
-console.log(response.body); // { id: 123, name: 'John', age: 30 }
-
+try {
+  const response = await postRequest(endpoint, payload, headers);
+  console.log(response);
+} catch (error) {
+  console.error(error);
+}
 ***
 
