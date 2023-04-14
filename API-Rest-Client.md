@@ -15,7 +15,7 @@ export const getRequest = async (endpoint: endpoints | string, payload: string |
         : payload ? await request.get(endpoint)
             .send(payload) : await request.get(endpoint)
 }
-```
+
 This Makes a GET request to the specified endpoint with optional payload and headers. 
 @param endpoint - The API endpoint to request. - This line provides documentation for the '**_endpoint_**' parameter, which is a necessary string or an enum value from the 'endpoints' enumeration representing the API endpoint to be requested."
 
