@@ -11,7 +11,7 @@ Currently setup notes, not documentation
 2. Install Android Studio
 2. Set Android Home Path (platform tools)
 2. Setup an Android Emulator
-2. Install Appium Inspector
+2. Install Appium Inspector https://github.com/appium/appium-inspector/releases
 2. Install Appium Installation
 Error: EACCES: permission denied, mkdir '/usr/local/lib/node_modules/appium'
 
